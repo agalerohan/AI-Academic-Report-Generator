@@ -1,0 +1,305 @@
+{
+  "template_code": "DBATU_CSMSS_AIDS_V1",
+  "name": "CSMSS Chh. Shahu College of Engineering (DBATU) — AI & DS Project Report",
+  "version": "1.0.0",
+  "status": "approved",
+  "institution": {
+    "university_name": "Dr. Babasaheb Ambedkar Technological University, Lonere",
+    "trust_name": "CSMSS",
+    "college_name": "CSMSS Chh. Shahu College of Engineering, Kanchanwadi, Chhatrapati Sambhajinagar",
+    "college_short_name": "CSMSS's Chh. Shahu College of Engineering, Chhatrapati Sambhajinagar",
+    "college_cover_lines": [
+      "CSMSS",
+      "Chh. Shahu College of Engineering,",
+      "Chh. Sambhajinagar"
+    ],
+    "department_name": "Department of Artificial Intelligence and Data Science",
+    "department_short": "Artificial Intelligence and Data Science",
+    "degree_name": "Bachelor of Technology in Artificial Intelligence and Data Science",
+    "default_report_type": "Seminar & Mini-Project Report",
+    "default_academic_year": "2026 – 2027",
+    "default_class_label": "T.Y. (Artificial Intelligence and Data Science)",
+    "default_hod_name": "Dr. S. R. Zanwar",
+    "default_principal_name": "Dr. G. B. Dongre",
+    "default_coordinator_name": "Dr. V. S. Karwande",
+    "default_place": "Chhatrapati Sambhajinagar",
+    "logos": {
+      "university_cover": "dbatu_logo_cover.jpg",
+      "university_certificate": "dbatu_logo_certificate.png",
+      "college_cover": "csmss_coe_logo_hd.png",
+      "sanstha_crest": "csmss_sanstha_logo.png"
+    }
+  },
+  "page_setup": {
+    "size": "A4",
+    "width_mm": 210.0,
+    "height_mm": 297.0,
+    "width_in": 8.27,
+    "height_in": 11.69,
+    "orientation": "portrait",
+    "margins_in": {
+      "left": 1.5,
+      "right": 1.0,
+      "top": 1.0,
+      "bottom": 1.0,
+      "header": 0.5,
+      "footer": 0.5
+    },
+    "printable_width_in": 5.77
+  },
+  "typography": {
+    "font_family": "Times New Roman",
+    "color_hex": "#000000",
+    "body": {
+      "size_pt": 12.0,
+      "bold": false,
+      "italic": false,
+      "align": "justify",
+      "line_spacing": 1.5,
+      "first_line_indent_cm": 0.5,
+      "space_before_pt": 0.0,
+      "space_after_pt": 6.0
+    },
+    "chapter_title": {
+      "size_pt": 14.0,
+      "bold": true,
+      "italic": false,
+      "all_caps": true,
+      "align": "center",
+      "format": "CHAPTER {roman} – {title}",
+      "two_line_mode": false,
+      "new_page": true,
+      "space_before_pt": 0.0,
+      "space_after_pt": 14.0
+    },
+    "front_matter_title": {
+      "size_pt": 14.0,
+      "bold": true,
+      "all_caps": true,
+      "align": "center",
+      "space_before_pt": 0.0,
+      "space_after_pt": 14.0
+    },
+    "section_heading": {
+      "size_pt": 12.0,
+      "bold": true,
+      "italic": false,
+      "align": "left",
+      "space_before_pt": 12.0,
+      "space_after_pt": 6.0
+    },
+    "subsection_heading": {
+      "size_pt": 12.0,
+      "bold": false,
+      "italic": true,
+      "align": "left",
+      "space_before_pt": 8.0,
+      "space_after_pt": 4.0
+    },
+    "table_caption": {
+      "position": "above",
+      "size_pt": 12.0,
+      "bold": true,
+      "italic": false,
+      "align": "center",
+      "format": "Table {chapter}.{seq}: {caption}",
+      "space_before_pt": 8.0,
+      "space_after_pt": 4.0
+    },
+    "figure_caption": {
+      "position": "below",
+      "size_pt": 12.0,
+      "bold": false,
+      "italic": false,
+      "align": "center",
+      "format": "Figure {chapter}.{seq}: {caption}",
+      "space_before_pt": 4.0,
+      "space_after_pt": 10.0
+    },
+    "equation": {
+      "size_pt": 12.0,
+      "align": "center",
+      "number_align": "right",
+      "format": "({chapter}.{seq})"
+    },
+    "table_cell": {
+      "size_pt": 10.5,
+      "header_bold": true,
+      "line_spacing": 1.15
+    }
+  },
+  "front_pages": {
+    "include_separate_title_page": false,
+    "sequence": [
+      { "key": "cover_page", "title": "Cover Page", "required": true, "numbering": "none" },
+      { "key": "title_page", "title": "Title Page", "required": false, "numbering": "none" },
+      { "key": "thesis_approval_certificate", "title": "THESIS APPROVAL CERTIFICATE", "required": true, "numbering": "none" },
+      { "key": "project_certificate", "title": "CERTIFICATE", "required": true, "numbering": "none" },
+      { "key": "acknowledgement", "title": "ACKNOWLEDGEMENT", "required": true, "numbering": "roman" },
+      { "key": "abstract", "title": "ABSTRACT", "required": true, "numbering": "roman" },
+      { "key": "table_of_contents", "title": "TABLE OF CONTENTS", "required": true, "numbering": "roman" },
+      { "key": "list_of_abbreviations", "title": "LIST OF ABBREVIATIONS", "required": true, "numbering": "roman" },
+      { "key": "list_of_figures", "title": "LIST OF FIGURES", "required": true, "numbering": "roman" },
+      { "key": "list_of_tables", "title": "LIST OF TABLES", "required": true, "numbering": "roman" },
+      { "key": "list_of_symbols", "title": "LIST OF SYMBOLS", "required": false, "numbering": "roman", "auto_include_when_symbols_present": true }
+    ],
+    "templates": {
+      "thesis_approval_singular": "This is to certify that the research work embodied in this thesis entitled “{title_upper}” has been carried out by {student_phrase}, a student of {college_short_name}, and is hereby approved for the award of the degree of {degree_name} of {university_name}.",
+      "thesis_approval_plural": "This is to certify that the research work embodied in this thesis entitled “{title_upper}” has been carried out by {student_phrase}, students of {college_short_name}, and is hereby approved for the award of the degree of {degree_name} of {university_name}.",
+      "certificate_para1_singular": "This is to certify that the research work embodied in this thesis entitled “{title}” has been carried out by {student_phrase}, studying at {college_short_name}, in partial fulfillment of the requirements for the award of the degree of {degree_name} in the {department_name} of {university_name}.",
+      "certificate_para1_plural": "This is to certify that the research work embodied in this thesis entitled “{title}” has been carried out by {student_phrase}, studying at {college_short_name}, in partial fulfillment of the requirements for the award of the degree of {degree_name} in the {department_name} of {university_name}.",
+      "certificate_para2": "This research work has been carried out under my guidance and supervision and is found satisfactory for the submission of the degree of {degree_short}.",
+      "acknowledgement_paragraphs_singular": [
+        "First and foremost, I would like to express my sincere gratitude to Almighty God for His blessings, guidance, and strength throughout the completion of this project.",
+        "I am deeply indebted to my project guide, {guide_name}, for their invaluable guidance, constant encouragement, insightful suggestions, and continuous support during the course of this work. Their expertise, patience, and motivation have been instrumental in the successful completion of this project.",
+        "I am also thankful to our Project Coordinator, {coordinator_name}, for providing timely reviews, technical feedback, and encouragement throughout the project timeline.",
+        "I take this opportunity to express my heartfelt thanks to {hod_name}, Head of the {department_name}, and {principal_name}, Principal, {college_short_name}, for providing the necessary facilities, encouragement, and academic environment for carrying out this project successfully.",
+        "I am also grateful to all the faculty members and staff of the {department_name} for their valuable support and cooperation throughout my academic journey.",
+        "I would like to extend my sincere thanks to my family and friends for their unwavering encouragement, moral support, and motivation, which helped me overcome challenges and successfully complete this project.",
+        "Finally, I express my gratitude to everyone who directly or indirectly contributed to the successful completion of this work."
+      ],
+      "acknowledgement_paragraphs_plural": [
+        "First and foremost, we would like to express our sincere gratitude to Almighty God for His blessings, guidance, and strength throughout the completion of this project.",
+        "We are deeply indebted to our project guide, {guide_name}, for their invaluable guidance, constant encouragement, insightful suggestions, and continuous support during the course of this work. Their expertise, patience, and motivation have been instrumental in the successful completion of this project.",
+        "We are also thankful to our Project Coordinator, {coordinator_name}, for providing timely reviews, technical feedback, and encouragement throughout the project timeline.",
+        "We take this opportunity to express our heartfelt thanks to {hod_name}, Head of the {department_name}, and {principal_name}, Principal, {college_short_name}, for providing the necessary facilities, encouragement, and academic environment for carrying out this project successfully.",
+        "We are also grateful to all the faculty members and staff of the {department_name} for their valuable support and cooperation throughout our academic journey.",
+        "We would like to extend our sincere thanks to our families and friends for their unwavering encouragement, moral support, and motivation, which helped us overcome challenges and successfully complete this project.",
+        "Finally, we express our gratitude to everyone who directly or indirectly contributed to the successful completion of this work."
+      ]
+    }
+  },
+  "pagination": {
+    "front_matter_format": "lowerRoman",
+    "main_body_format": "decimal",
+    "arabic_start_chapter": 1,
+    "footer_alignment": "center",
+    "header_enabled": false
+  },
+  "report_profiles": [
+    {
+      "id": "btech_mini_project",
+      "label": "Seminar & Mini-Project Report",
+      "degree_name": "Bachelor of Technology in Artificial Intelligence and Data Science",
+      "degree_short": "Bachelor of Technology",
+      "target_pages_min": 30,
+      "target_pages_max": 50,
+      "recommended_group_min": 2,
+      "recommended_group_max": 3,
+      "min_references": 12,
+      "chapter_page_targets": { "1": [4, 6], "2": [7, 10], "3": [8, 12], "4": [7, 12], "5": [2, 4] }
+    },
+    {
+      "id": "btech_major_project",
+      "label": "Final Year Project Report",
+      "degree_name": "Bachelor of Technology in Artificial Intelligence and Data Science",
+      "degree_short": "Bachelor of Technology",
+      "target_pages_min": 50,
+      "target_pages_max": 70,
+      "recommended_group_min": 2,
+      "recommended_group_max": 4,
+      "min_references": 18,
+      "chapter_page_targets": { "1": [6, 8], "2": [12, 16], "3": [14, 18], "4": [12, 18], "5": [3, 5] }
+    },
+    {
+      "id": "mtech_project",
+      "label": "M.Tech Project Report",
+      "degree_name": "Master of Technology in Artificial Intelligence and Data Science",
+      "degree_short": "Master of Technology",
+      "target_pages_min": 65,
+      "target_pages_max": 95,
+      "recommended_group_min": 1,
+      "recommended_group_max": 1,
+      "min_references": 22,
+      "chapter_page_targets": { "1": [5, 10], "2": [20, 25], "3": [15, 25], "4": [20, 30], "5": [3, 6] }
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "roman": "I",
+      "title": "INTRODUCTION",
+      "required": true,
+      "sections": [
+        { "number": "1.1", "title": "Introduction", "required": true, "directive": "Begin with broad domain background, narrow to the specific problem, define key terms, state the research problem and significance, include IEEE citations, and conclude with a transition." },
+        { "number": "1.2", "title": "Objectives", "required": true, "directive": "Present 4–6 numbered measurable objectives beginning with strong action verbs." },
+        { "number": "1.3", "title": "Necessity", "required": true, "directive": "Explain practical, technical, economic, and societal necessity of the proposed system." },
+        { "number": "1.4", "title": "Challenges", "required": true, "directive": "Present current technical challenges, real-world constraints, and open research issues." },
+        { "number": "1.5", "title": "Applications", "required": true, "directive": "Group real-world applications clearly by domain using structured bullet points." },
+        { "number": "1.6", "title": "Organization of Report", "required": true, "directive": "Provide one concise paragraph summarizing the contents of each chapter (Chapters I to V)." }
+      ]
+    },
+    {
+      "number": 2,
+      "roman": "II",
+      "title": "LITERATURE SURVEY",
+      "required": true,
+      "sections": [
+        { "number": "2.1", "title": "Literature Survey", "required": true, "directive": "Organize critically by themes using genuine verified publications (methods, datasets, metrics, strengths, and limitations), concluding with a comparative Literature Summary Table." },
+        { "number": "2.2", "title": "Summary of Literature", "required": true, "directive": "Synthesize overall methodological trends, dataset patterns, and performance trade-offs across the reviewed literature." },
+        { "number": "2.3", "title": "Research Gap and Motivation", "required": true, "directive": "Present a structured Research Gap Analysis Table followed by clear technical motivation for the proposed work." }
+      ]
+    },
+    {
+      "number": 3,
+      "roman": "III",
+      "title": "SYSTEM DEVELOPMENT",
+      "required": true,
+      "sections": [
+        { "number": "3.1", "title": "Model Development", "required": true, "directive": "Describe the complete methodology in logical sequence accompanied by a system workflow/process flowchart." },
+        { "number": "3.2", "title": "Architecture Diagram", "required": true, "directive": "Insert a high-resolution system architecture diagram and explain each major architectural block in dedicated subsections (3.2.1, 3.2.2, ...)." },
+        { "number": "3.3", "title": "Algorithms", "required": true, "directive": "Provide theoretical foundation, mathematical equations or pseudocode, computational complexity where applicable, and justification for algorithm selection." },
+        { "number": "3.4", "title": "Technology Stack", "required": true, "directive": "Present hardware requirements, software environment, programming languages, libraries, and frameworks in clean structured tables." },
+        { "number": "3.5", "title": "Datasets", "required": true, "directive": "Describe dataset sources, size, attributes/features, target variables, class distributions, and representative data samples." }
+      ]
+    },
+    {
+      "number": 4,
+      "roman": "IV",
+      "title": "DATASETS AND EVALUATION PARAMETERS",
+      "required": true,
+      "sections": [
+        { "number": "4.1", "title": "Dataset Preprocessing and Splits", "required": true, "directive": "Describe data cleaning, normalization, encoding, augmentation, feature engineering, train/validation/test split ratios, and data leakage prevention measures with citations." },
+        { "number": "4.2", "title": "Performance Metrics", "required": true, "directive": "Define each relevant evaluation metric mathematically with numbered right-aligned equations and interpret each metric in context." },
+        { "number": "4.3", "title": "Result Analysis and Discussion", "required": true, "directive": "Present quantitative evaluation tables, plots/charts, statistical interpretation, error analysis, and technical discussion based strictly on actual/verified results (mark unexecuted metrics for verification rather than fabricating values)." },
+        { "number": "4.4", "title": "Comparative Analysis", "required": true, "directive": "Compare the proposed system against baseline implementations and verified literature benchmarks using consistent metrics and datasets." }
+      ]
+    },
+    {
+      "number": 5,
+      "roman": "V",
+      "title": "CONCLUSION AND FUTURE SCOPE",
+      "required": true,
+      "sections": [
+        { "number": "5.1", "title": "Conclusion", "required": true, "directive": "Summarize achieved objectives, key engineering contributions, and validated findings cleanly without introducing unverified claims." },
+        { "number": "5.2", "title": "Limitations and Future Scope", "required": true, "directive": "Discuss current technical limitations honestly and propose realistic, concrete directions for future enhancements." }
+      ]
+    }
+  ],
+  "back_matter": {
+    "references": {
+      "title": "REFERENCES",
+      "required": true,
+      "default_style": "IEEE",
+      "supported_styles": ["IEEE", "CSMSS_CUSTOM", "APA"],
+      "require_doi_verification": true
+    },
+    "appendices": [
+      { "code": "I", "title": "Code", "required": false },
+      { "code": "II", "title": "Publications", "required": false },
+      { "code": "III", "title": "Courses & Certifications", "required": false },
+      { "code": "IV", "title": "Plagiarism Report", "required": false }
+    ]
+  },
+  "validation_rules": {
+    "disallow_first_person_in_chapters": true,
+    "require_figure_table_mention_before_appearance": true,
+    "require_zero_placeholders": true,
+    "require_bidirectional_citation_match": true,
+    "max_image_width_in": 5.5,
+    "min_image_dpi_effective": 96,
+    "toc_borderless": true,
+    "margin_tolerance_in": 0.08,
+    "line_spacing_tolerance": 0.12
+  }
+}

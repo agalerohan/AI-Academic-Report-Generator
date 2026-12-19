@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
+
+.a4-preview-sheet {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  line-height: 1.5;
+  color: #000000;
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(15, 41, 66, 0.1);
+}
+
+.a4-preview-sheet p {
+  text-align: justify;
+  text-indent: 0.5cm;
+  font-size: 12pt;
+  margin-bottom: 6pt;
+}
+
+.a4-preview-sheet p.no-indent {
+  text-indent: 0;
+}
+
+.a4-preview-sheet h1 {
+  font-size: 14pt;
+  font-weight: 700;
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 14pt;
+}
+
+.a4-preview-sheet h2 {
+  font-size: 12pt;
+  font-weight: 700;
+  text-align: left;
+  margin-top: 12pt;
+  margin-bottom: 6pt;
+}
+
+.a4-preview-sheet h3 {
+  font-size: 12pt;
+  font-style: italic;
+  font-weight: 400;
+  text-align: left;
+  margin-top: 8pt;
+  margin-bottom: 4pt;
+}
