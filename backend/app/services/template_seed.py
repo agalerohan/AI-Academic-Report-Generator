@@ -27,11 +27,18 @@ def sync_template_assets() -> None:
 def seed_initial_data(db: Session) -> None:
     sync_template_assets()
 
-    # 1. Seed Default Administrator if missing
-    admin = db.query(User).filter(User.email == settings.DEFAULT_ADMIN_EMAIL).first()
+       # 1. Seed Default Administrator if missing
+    admin_email = settings.DEFAULT_ADMIN_EMAIL.strip().lower()
+
+    admin = (
+        db.query(User)
+        .filter(User.email.ilike(admin_email))
+        .first()
+    )
+
     if not admin:
         admin = User(
-            email=settings.DEFAULT_ADMIN_EMAIL,
+            email=admin_email,
             full_name=settings.DEFAULT_ADMIN_NAME,
             password_hash=hash_password(settings.DEFAULT_ADMIN_PASSWORD),
             role="admin",
